@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chat Assistant</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:#fff;
+width:420px;
+max-width:90%;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.logo{
+font-size:55px;
+margin-bottom:15px;
+}
+
+h1{
+color:#111827;
+margin-bottom:15px;
+}
+
+p{
+color:#555;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+button{
+width:100%;
+padding:16px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:#fff;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+.footer{
+margin-top:20px;
+font-size:14px;
+color:#888;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<div class="logo">🤖</div>
+
+<h1>AI Assistant</h1>
+
+<p>
+Welcome! Click the button below to chat with our AI Assistant.
+We're here to answer your questions anytime.
+</p>
+
+<button onclick="window.open('https://kfh.app.n8n.cloud/webhook/b567d98b-aabb-4963-b0f8-6b1e8b5f8959/chat','_blank')">
+Start Chat
+</button>
+
+<div class="footer">
+Powered by n8n AI Agent
+</div>
+
+</div>
+
+</body>
+</html>
